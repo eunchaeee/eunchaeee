@@ -1,4 +1,4 @@
-### Unity Client Developer | 유니티 클라이언트 개발자 (3Y+)
+### 게임 및 콘텐츠 개발
 
 ---
 
